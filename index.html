@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car★'s Makeup</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Georgia&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos principales */  
+        body {
+            background-color: #F5F0ED;
+            font-family: Georgia, serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #F9D0D5;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Título con estrella */
+        h1 {
+            color: #6B0A23;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.5em;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        /* Navegación */
+        nav {
+            background-color: #DA9FA6;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #6B0A23;
+            text-decoration: none;
+            font-family: Georgia, serif;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        /* Catálogo */
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;  /* Aumentado de 25px a 30px */
+            padding: 30px;  /* Aumentado de 25px a 30px */
+            max-width: 1000px;  /* Reducido de 1100px a 1000px */
+            margin: 0 auto;
+        }
+
+        .producto {
+            background-color: white;
+            border-radius: 15px;  /* Aumentado de 10px a 15px */
+            padding: 25px;  /* Aumentado de 20px a 25px */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);  /* Modificado para mejor efecto */
+            min-height: 350px;
+            border: 2px solid #F9D0D5;  /* Agregado borde */
+        }
+
+        .producto img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 12px;  /* Ajustado para coincidir con el producto */
+            border: 1px solid #F9D0D5;  /* Agregado borde a la imagen */
+            margin: 0 auto;
+            display: block;
+            max-height: 280px;
+        }
+
+        .producto h3 {
+            color: #6B0A23;
+            margin: 15px 0;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.3em;
+            font-weight: 700;
+        }
+
+        .producto p {
+            color: #6B0A23;
+            font-family: Georgia, serif;
+            font-weight: bold;
+            margin: 15px 0;
+            font-size: 1.1em;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #F9D0D5;
+            padding: 30px;  /* Aumentado de 25px a 30px */
+            text-align: center;
+            margin-top: 30px;  /* Aumentado de 25px a 30px */
+        }
+
+        footer p {
+            color: #6B0A23;
+            font-family: Georgia, serif;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Car★'s</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="catalogo" class="catalogo">
+            <!-- Producto 1 -->
+            <div class="producto">
+                <img src="img/peru.jpeg" alt="Good Girl Eau de perfum">
+                <h3>Good Girl Eau de perfum 80ml</h3>
+                <p>1400Q</p>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="producto">
+                <img src="img/imagen2.jpeg" alt="Rímel Dior">
+                <h3>Rímel Dior</h3>
+                <p>480Q</p>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="producto">
+                <img src="img/imagen3.jpeg" alt="Base Dior">
+                <h3>Base Dior</h3>
+                <p>460Q</p>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="producto">
+                <img src="img/67.jpeg" alt="fijador one size">
+                <h3>fijador one size</h3>
+                <p>299Q</p>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="producto">
+                <img src="img/xd.jpeg" alt="cartera ysl"
+">                <h>cartera ysl</h3>
+                <p>11,000Q</p>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="producto">
+                <img src="img/34.jpeg" alt="brillo Patrick Ta">
+                <h3>brillo Patrick Ta</h3>
+                <p>340Q</p>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="producto">
+                <img src="img/imagen4.jpeg" alt="Gloss Dior">
+                <h3>Gloss Dior</h3>
+                <p>400Q</p>
+            </div>
+
+            <!-- Producto 8 -->
+            <div class="producto">
+                <img src="img/base.jpeg" alt="Corrector Dior">
+                <h3>Corrector Dior</h3>
+                <p>450Q</p>
+            </div>
+
+            <!-- Producto 9 -->
+            <div class="producto">
+                <img src="img/perfume.jpeg" alt="Miss Dior">
+                <h3>Perfume Miss Dior60ml</h3>
+                <p>1147Q</p>
+            </div>
+
+            <!-- Producto 10 -->
+            <div class="producto">
+                <img src="img/33.jpeg" alt="talc free pwder Blush">
+                <h3>"talc free pwder Blush</h3>
+                <p>300Q</p>
+            </div>
+
+            <!-- Producto 11 -->
+            <div class="producto">
+                <img src="img/kit1.jpeg" alt="kit Gloss Dior">
+                <h3>kit Gloss Dior</h3>
+                <p>800Q</p>
+            </div>
+
+            <!-- Producto 12 -->
+            <div class="producto">
+                <img src="img/peru3.jpeg" alt="tinta bene tint">
+                <h3>tinta benetint</h3>
+                <p>300Q</p>
+            </div>
+
+            <!-- Producto 13 -->
+            <div class="producto">
+                <img src="img/peru2.jpeg" alt="soft pinch luminous pwder blush">
+                <h3>Csoft pinch luminous pwder blush rare beuty</h3>
+                <p>300Q</p>
+            </div>
+
+            <!-- Producto 14 -->
+            <div class="producto">
+                <img src="img/12.jpeg" alt="Rubor rare beuty">
+                <h3>Rubor rare beuty</h3>
+                <p>199Q</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Car★'s Makeup</p> <p>contacto 502+ 67232415</p>
+    </footer>
+</body>
+</html>
